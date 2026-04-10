@@ -1,0 +1,16 @@
+version: '3'
+
+services:
+    blog-admin-web:
+        build: .
+        container_name: blog-admin-web
+        image: blog-admin-web # 이미지 이름을 직접 지정
+        ports:
+            - '21020:80' # 호스트의 21020 포트를 컨테이너의 80 포트와 연결
+        restart: always # 컨테이너가 항상 재시작되도록 설정
+        deploy:
+            resources:
+                limits:
+                    memory: 64M
+                reservations:
+                    memory: 32M # 최소 보장 메모리

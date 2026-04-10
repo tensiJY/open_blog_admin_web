@@ -1,0 +1,11 @@
+.toastui-editor img {
+    display: block;
+    margin: 0 auto;
+}
+.toastui-editor-md-mode {
+    background-color: white;
+}
+
+.toastui-editor-popup-body {
+    color: black;
+}
